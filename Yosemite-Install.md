@@ -1,12 +1,4 @@
-Hello,
-
-**Looking to install El Capitan on Asus Q501LA?** [Go Here](https://github.com/shamesung/Asus-Q501LA-Hackintosh/wiki/El-Capitan-Install)
-
-Install Yosemite/Mavericks on Asus Q501LA, **are you installing 10.10.2 or above?** [Go here to read more information!](https://github.com/gvkt/Asus-Q501LA-Hackintosh/wiki)
-
-------------------------------------------------------------------------------------
-
-Here is a tutorial how to install Yosemite on your laptop, Asus Q501LA.
+Tutorial how to install Yosemite on your laptop, Asus Q501LA.
 
 Download the [contents of DSDT/SSDT and kexts](https://github.com/shamesung/Asus-Q501LA-Hackintosh).
 
