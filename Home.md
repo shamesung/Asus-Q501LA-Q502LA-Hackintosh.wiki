@@ -26,7 +26,7 @@ Since this laptop has UEFI motherboard, you will need to use Clover bootloader. 
 * Name one as CLOVER (Format as MS DOS) and other one as Untitled (Formate as Mac Journaled) and Boot Options as MBR
 * Then click Apply
 
-![](http://farm6.staticflickr.com/5521/12475004833_baec2d51ba_o.jpg)
+![](http://i.imgur.com/iBacPzh.png)
 
 * Open Terminal
 * Type in:
