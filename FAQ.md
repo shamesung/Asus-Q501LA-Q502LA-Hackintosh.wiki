@@ -13,6 +13,7 @@ When attempting El Capitan update, it hangs only on the last 1 second of install
 > Oct  3 05:56:45 MacBook-Pro Unknown[439]:         {
 > Oct  3 05:56:45 MacBook-Pro Unknown[439]:         UnicodeRange = "<__NSCFCharacterSet: 0x7fe26c5d39f0>";
 > Oct  3 05:56:45 MacBook-Pro Unknown[439]:         name = NotoSansHanunoo;
+
 Fix: Wait until it finishes
 
 Issue: Media Kit reports not enough space
