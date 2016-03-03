@@ -20,7 +20,7 @@ Issue: Media Kit reports not enough space
 Fix:http://www.tonymacx86.com/yosemite-laptop-support/168286-guide-solving-media-kit-reports-not-enough-space-device-requested-operation-error.html
 
 Mount EFI Partition:
-Open Terminal:
-diskutil list
-diskutil mount /dev/disk0sX
-Where X is disk# of EFI
+> Open Terminal:
+> diskutil list
+> diskutil mount /dev/disk0sX
+> Where X is disk# of EFI
