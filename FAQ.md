@@ -13,5 +13,5 @@ Oct  3 05:56:45 MacBook-Pro Unknown[439]:         UnicodeRange = "<__NSCFCharact
 Oct  3 05:56:45 MacBook-Pro Unknown[439]:         name = NotoSansHanunoo;
 Fix: Wait until it finishes
 
-Issue: 
-Fix:
+Issue: Media Kit reports not enough space
+Fix:http://www.tonymacx86.com/yosemite-laptop-support/168286-guide-solving-media-kit-reports-not-enough-space-device-requested-operation-error.html
