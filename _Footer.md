@@ -1,2 +1,2 @@
 * Shamesung Electronics Co., Ltd. 
-* 노믇성 전자공학 Co., Ltd.
+* [노믇성 전자공학 Co., Ltd.](https://translate.google.com/translate_tts?ie=UTF-8&q=shame%20%EC%84%B1%20%EC%A0%84%EC%9E%90%EA%B3%B5%ED%95%99%20Co.%2C%20Ltd.&tl=ko&total=1&idx=0&textlen=22&tk=924749.535942&client=t&prev=input)
